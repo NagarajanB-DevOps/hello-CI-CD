@@ -1,0 +1,14 @@
+Name : My First CI Pipeline
+
+On: [push]
+
+jobs:
+build:
+runs-on: ubuntu-latest
+
+steps:
+-name : Get my code
+uses  : actions/checkout@v3
+
+-name : Run my program
+run    : python hello.py
