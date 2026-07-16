@@ -1,14 +1,15 @@
-Name : My First CI Pipeline
+name : My First CI Pipeline
 
-On: [push]
+on:
+    push:  
 
 jobs:
-build:
-runs-on: ubuntu-latest
+    build:
+        runs-on: ubuntu-latest
 
-steps:
--name : Get my code
-uses  : actions/checkout@v3
+        steps:
+              - name: Get my code
+                uses: actions/checkout@v3
 
--name : Run my program
-run    : python hello.py
+              - name: Run my program
+                run: python hello.py
